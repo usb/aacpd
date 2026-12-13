@@ -1,0 +1,12 @@
+[Unit]
+Description=aacpd: AirPods in-ear auto-pause and battery level in GNOME
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=@BINDIR@/aacpd @AIRPODS_MAC@
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

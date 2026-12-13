@@ -1,0 +1,4 @@
+option('airpods_mac', type : 'string', value : '',
+  description : 'Bluetooth MAC address of the AirPods to manage (required)')
+option('systemd_user_unit_dir', type : 'string', value : '',
+  description : 'Where to install aacpd.service (default: <prefix>/<datadir>/systemd/user)')
